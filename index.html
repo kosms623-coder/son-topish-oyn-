@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Son Topish O‘yini</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <canvas id="bgCanvas"></canvas>
+  <canvas id="fireworksCanvas"></canvas>
+
+  <main class="card">
+    <span class="badge">7 Urinish • Neon Arena</span>
+    <h1>Son Topish O‘yini</h1>
+
+    <!-- 1-BOSQICH: Boshida yashirin son kiritish -->
+    <section id="setupPhase">
+      <p class="subtitle">
+        Boshida yashirin sonni kiriting (<strong>1 dan 100 gacha</strong>). O‘yinchi uni <strong>7 urinishda</strong> topishi kerak.
+      </p>
+      <div class="input-group">
+        <input type="password" id="secretInput" min="1" max="100" placeholder="Son (1-100)" autocomplete="off" />
+        <button type="button" id="startBtn">Boshlash</button>
+      </div>
+      <div class="status" id="setupStatus"></div>
+    </section>
+
+    <!-- 2-BOSQICH: Sonni topish -->
+    <section id="playPhase" class="hidden">
+      <p class="subtitle" id="infoText">1 dan 100 gacha sonni toping! Qolgan urinish: <strong>7</strong></p>
+      <div class="attempts-bar" id="attemptsBar"></div>
+
+      <div class="input-group" id="guessControls">
+        <input type="number" id="guessInput" min="1" max="100" placeholder="Taxmin..." autocomplete="off" />
+        <button type="button" id="guessBtn">Topish</button>
+      </div>
+
+      <div class="status" id="gameStatus"></div>
+      <div class="history" id="historyBox"></div>
+
+      <button type="button" class="btn-secondary hidden" id="restartBtn">Yana o‘ynash</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
